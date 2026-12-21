@@ -2,7 +2,7 @@ import streamlit as st
 from functions.plot import plot_history
 
 ticker = st.sidebar.text_input(
-   'Ticker:', value = 'AAPL'
+   'Ticker:', value = 'AMD'
 )
 
 st.title(f'Stock price from {ticker}')
